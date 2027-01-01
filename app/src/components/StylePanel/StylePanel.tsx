@@ -21,7 +21,7 @@ const ALGOS: { id: Algo; label: string }[] = [
   { id: 'ascii', label: 'ASCII' },
   { id: 'gbcam', label: 'GB Cam' },
   { id: 'lyrics', label: 'Lyrics' },
-  { id: 'vinyl', label: 'Vinyl' },
+  { id: 'vinyl', label: 'Record' },
 ];
 
 const SWATCH_H = 52;
