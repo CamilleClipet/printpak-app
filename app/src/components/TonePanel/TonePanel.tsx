@@ -55,7 +55,7 @@ export function TonePanel() {
 
   return (
     <div>
-      <div className={styles.legend}>Start here</div>
+      <div className={styles.legend}>Tone presets</div>
       <PresetList setActive={setActive} />
       <div className={styles.seg}>
         <button type="button" className={styles.toggle} onClick={runAuto}>Auto</button>
@@ -63,7 +63,7 @@ export function TonePanel() {
       </div>
       <div className={styles.hint}>{autoMsg}</div>
 
-      <div className={styles.legend}>Main</div>
+      <div className={styles.legend}>Tone fine-tuning</div>
       <Slider label="White point" value={active.white} min={50} max={255} onChange={(v) => setActive({ white: v })} glyph="W"
         hint="The one setting that guarantees zero dots. At 254 some still remain." />
       <Slider label="Sky" value={active.sky} min={0} max={100} onChange={(v) => setActive({ sky: v })} glyph="S"
@@ -71,7 +71,7 @@ export function TonePanel() {
 
       <div className={styles.seg}>
         <button type="button" className={styles.toggle} aria-pressed={moreOpen} onClick={() => setMoreOpen((o) => !o)}>
-          More settings
+          More fine-tuning
         </button>
       </div>
 
